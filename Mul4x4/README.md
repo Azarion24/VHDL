@@ -32,4 +32,4 @@ The architecture `Behavioral` uses a combination of AND gates and full adders (F
    - The final product `y` is constructed by combining the least significant bits from `AB0`, `tmp1`, `tmp2`, and `tmp3`, along with the carry-out from the last stage.
 
 ## Summary
-This module multiplies two 4-bit numbers using a series of AND gates and full adders to compute partial products and sum them up in stages. The final 8-bit product is available at the output `y`.s
+This module multiplies two 4-bit numbers using a series of AND gates and full adders to compute partial products and sum them up in stages. The final 8-bit product is available at the output `y`.

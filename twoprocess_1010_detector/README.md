@@ -53,4 +53,4 @@ The FSM uses five distinct states:
 
 ## Notes
 
-This implementation represents a classic Mealy-type state machine where the output depends on both the current state and input. The two-process approach provides clean separation between state registration and transition logic, making the design more readable and maintainable.
+This implementation is a Moore-type state machine: the output depends only on the current state (it is high in S4). The two-process approach provides clean separation between state registration and transition logic, making the design more readable and maintainable.

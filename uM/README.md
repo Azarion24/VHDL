@@ -15,7 +15,7 @@ This project implements a microprocessor in VHDL. It includes essential componen
 ### Files
 
 - **`uM.vhd`** - Main file containing the microprocessor description.
-- **`testbench.vhd`** - Test file for simulating the microprocessor's operation.
+- **`Test.vhd`** - Testbench for simulating the microprocessor's operation.
 
 ### Instructions
 
@@ -58,7 +58,7 @@ The microprocessor supports the following instructions:
 
 ## Simulation
 
-To test the microprocessor, use the `testbench.vhd` file and run the simulation in ModelSim, Quartus, or another compatible tool.
+To test the microprocessor, use the `Test.vhd` testbench and run the simulation in ModelSim, Quartus, or another compatible tool.
 
 ## Future Improvements
 
